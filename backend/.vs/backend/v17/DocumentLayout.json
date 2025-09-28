@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Projects\\LoginRegistration\\backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C13890E6-6238-445B-9481-3DDA5B96FE10}|backend\\backend.csproj|C:\\Projects\\LoginRegistration\\backend\\backend\\controllers\\testcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C13890E6-6238-445B-9481-3DDA5B96FE10}|backend\\backend.csproj|solutionrelative:backend\\controllers\\testcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C13890E6-6238-445B-9481-3DDA5B96FE10}|backend\\backend.csproj|c:\\projects\\loginregistration\\backend\\backend\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C13890E6-6238-445B-9481-3DDA5B96FE10}|backend\\backend.csproj|solutionrelative:backend\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C13890E6-6238-445B-9481-3DDA5B96FE10}|backend\\backend.csproj|C:\\Projects\\LoginRegistration\\backend\\backend\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{C13890E6-6238-445B-9481-3DDA5B96FE10}|backend\\backend.csproj|solutionrelative:backend\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C13890E6-6238-445B-9481-3DDA5B96FE10}|backend\\backend.csproj|C:\\Projects\\LoginRegistration\\backend\\backend\\app_start\\webapiconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C13890E6-6238-445B-9481-3DDA5B96FE10}|backend\\backend.csproj|solutionrelative:backend\\app_start\\webapiconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WebApiConfig.cs",
+              "DocumentMoniker": "C:\\Projects\\LoginRegistration\\backend\\backend\\App_Start\\WebApiConfig.cs",
+              "RelativeDocumentMoniker": "backend\\App_Start\\WebApiConfig.cs",
+              "ToolTip": "C:\\Projects\\LoginRegistration\\backend\\backend\\App_Start\\WebApiConfig.cs",
+              "RelativeToolTip": "backend\\App_Start\\WebApiConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T15:06:16.815Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Projects\\LoginRegistration\\backend\\backend\\Web.config",
+              "RelativeDocumentMoniker": "backend\\Web.config",
+              "ToolTip": "C:\\Projects\\LoginRegistration\\backend\\backend\\Web.config",
+              "RelativeToolTip": "backend\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAACIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-09-22T13:57:10.617Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Projects\\LoginRegistration\\backend\\backend\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "backend\\Models\\Student.cs",
+              "ToolTip": "C:\\Projects\\LoginRegistration\\backend\\backend\\Models\\Student.cs",
+              "RelativeToolTip": "backend\\Models\\Student.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAQwBAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T13:53:34.982Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TestController.cs",
+              "DocumentMoniker": "C:\\Projects\\LoginRegistration\\backend\\backend\\Controllers\\TestController.cs",
+              "RelativeDocumentMoniker": "backend\\Controllers\\TestController.cs",
+              "ToolTip": "C:\\Projects\\LoginRegistration\\backend\\backend\\Controllers\\TestController.cs",
+              "RelativeToolTip": "backend\\Controllers\\TestController.cs",
+              "ViewState": "AgIAADcAAAAAMjMzMzPzvzkAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T13:52:39.624Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
